@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "mint-share-image"
-abstract: "Build deterministic SVG share images from mint facts without a screenshot service."
+abstract: "Static browser tool that wraps token facts (name, symbol, supply, decimals) in a SHA-256 hashed JSON envelope under a token2022 object with a fixed atomicPlan list and a 4,096-byte Solana v1 meter. It generates no SVG or image and reads no mint."
 repository-code: "https://github.com/nirholas/mint-share-image"
-url: "https://three.ws"
+url: "https://nirholas.github.io/mint-share-image/"
 authors:
   - name: three.ws
     website: "https://three.ws"

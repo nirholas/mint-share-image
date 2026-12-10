@@ -2,7 +2,7 @@
   "slug": "mint-share-image",
   "name": "Mint Share Image",
   "kind": "token",
-  "description": "Build deterministic SVG share images from mint facts without a screenshot service.",
+  "description": "Static browser tool that wraps token facts (name, symbol, supply, decimals) in a SHA-256 hashed JSON envelope under a token2022 object with a fixed atomicPlan list and a 4,096-byte Solana v1 meter. It generates no SVG or image and reads no mint.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

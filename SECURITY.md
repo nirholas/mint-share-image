@@ -1,6 +1,6 @@
 # Security
 
-Mint Share Image never requests or stores a seed phrase or private key. Wallet connection is client-side and optional. The current release generates and measures payloads but does not broadcast transactions. Treat generated payloads as untrusted until reviewed. Report vulnerabilities privately through GitHub Security Advisories.
+Mint Share Image never requests or stores a seed phrase or private key. Wallet connection is client-side and optional. The current release generates and measures payloads but does not broadcast transactions. Treat generated payloads as untrusted until reviewed. Report vulnerabilities privately through [GitHub Security Advisories](https://github.com/nirholas/mint-share-image/security/advisories/new), not a public issue.
 
 <!-- pq-crypto:start -->
 ## Cryptography and post-quantum readiness

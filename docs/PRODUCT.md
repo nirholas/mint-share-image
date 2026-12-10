@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Build deterministic SVG share images from mint facts without a screenshot service.
+Wrap token facts (name, symbol, supply, decimals) in a hashed JSON envelope (a `token2022` object plus a constant four-step `atomicPlan` list) and show how it sizes against the 4,096-byte Solana transaction v1 limit. It makes no image and reads no mint.
 
 ## User flow
 
